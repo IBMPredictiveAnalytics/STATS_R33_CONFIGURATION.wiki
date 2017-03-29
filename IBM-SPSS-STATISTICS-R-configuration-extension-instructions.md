@@ -9,7 +9,9 @@ IBM SPSS Statistics - Integration Plug-in for R provides the tools that are requ
 The IBM SPSS Statistics R Configuration Extension is designed for the following applications:
 * IBM SPSS Statistics for Windows
 * IBM SPSS Statistics for Mac OS
+
 The IBM SPSS Statistics R Configuration Extension components work with any valid IBM SPSS Statistics license. 
+
 If you have not already done so, follow the instructions provided with the IBM SPSS Statistics software and install the application on the same workstation where you will install the IBM SPSS Statistics R Configuration Extension. 
 
 # Downloading and installing R
